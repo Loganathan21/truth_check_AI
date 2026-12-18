@@ -1,0 +1,533 @@
+[
+  {
+    "id": 1797566328601,
+    "type": "image",
+    "preview": "Real ISRO PSLV launch photo.jpg",
+    "verdict": "UNVERIFIED",
+    "truthScore": 65,
+    "fakeScore": 35,
+    "confidence": 50,
+    "reasons": [
+      "Image metadata checked (prototype). Connect a CNN model for deepfake artifact detection."
+    ],
+    "date": "2026-12-18T03:58:48.601Z"
+  },
+  {
+    "id": 1797566234983,
+    "type": "image",
+    "preview": "2.jpeg",
+    "verdict": "UNVERIFIED",
+    "truthScore": 65,
+    "fakeScore": 35,
+    "confidence": 50,
+    "reasons": [
+      "Image metadata checked (prototype). Connect a CNN model for deepfake artifact detection."
+    ],
+    "date": "2026-12-18T03:57:14.983Z"
+  },
+  {
+    "id": 1797566197327,
+    "type": "image",
+    "preview": "sasuke-uchiha-dark-7680x4320-19881.jpg",
+    "verdict": "UNVERIFIED",
+    "truthScore": 65,
+    "fakeScore": 35,
+    "confidence": 50,
+    "reasons": [
+      "Image metadata checked (prototype). Connect a CNN model for deepfake artifact detection."
+    ],
+    "date": "2026-12-18T03:56:37.327Z"
+  },
+  {
+    "id": 1797566181601,
+    "type": "image",
+    "preview": "Engineering Students vs Placement Season.png",
+    "verdict": "UNVERIFIED",
+    "truthScore": 65,
+    "fakeScore": 35,
+    "confidence": 50,
+    "reasons": [
+      "Image metadata checked (prototype). Connect a CNN model for deepfake artifact detection."
+    ],
+    "date": "2026-12-18T03:56:21.601Z"
+  },
+  {
+    "id": 1797566067867,
+    "type": "ai-text",
+    "preview": "Artificial intelligence is transforming industries across the world through automation and data analysis. Furthermore, i",
+    "verdict": "REAL",
+    "truthScore": 57,
+    "fakeScore": 43,
+    "confidence": 62,
+    "reasons": [
+      "AI-generated probability: 43% (Unlikely to be AI-generated)"
+    ],
+    "aiWriting": {
+      "aiScore": 43,
+      "humanScore": 57,
+      "classLabel": "Unlikely to be AI-generated",
+      "chunks": [
+        {
+          "index": 1,
+          "chunk": "Artificial intelligence is transforming industries across the world through automation and data analysis.",
+          "aiScore": 40,
+          "humanScore": 60,
+          "classLabel": "Unlikely to be AI-generated"
+        },
+        {
+          "index": 2,
+          "chunk": "Furthermore, it enables organizations to make faster and more accurate decisions.",
+          "aiScore": 58,
+          "humanScore": 42,
+          "classLabel": "Cannot determine"
+        },
+        {
+          "index": 3,
+          "chunk": "aana enakku indha topic konjam kashtama dhaan irukku da, nalaikku exam vera irukku!",
+          "aiScore": 32,
+          "humanScore": 68,
+          "classLabel": "Unlikely to be AI-generated"
+        }
+      ]
+    },
+    "date": "2026-12-18T03:54:27.867Z"
+  },
+  {
+    "id": 1797566056590,
+    "type": "ai-text",
+    "preview": "Artificial intelligence is transforming industries across the world through automation and data analysis. Furthermore, i",
+    "verdict": "UNVERIFIED",
+    "truthScore": 50,
+    "fakeScore": 50,
+    "confidence": 55,
+    "reasons": [
+      "AI-generated probability: 50% (Cannot determine)"
+    ],
+    "aiWriting": {
+      "aiScore": 50,
+      "humanScore": 50,
+      "classLabel": "Cannot determine",
+      "chunks": [
+        {
+          "index": 1,
+          "chunk": "Artificial intelligence is transforming industries across the world through automation and data analysis. Furthermore, it enables organizations to make faster and more accurate dec",
+          "aiScore": 50,
+          "humanScore": 50,
+          "classLabel": "Cannot determine"
+        }
+      ]
+    },
+    "date": "2026-12-18T03:54:16.590Z"
+  },
+  {
+    "id": 1797566043691,
+    "type": "ai-text",
+    "preview": "Furthermore, it is important to note that artificial intelligence has significantly transformed the modern technological",
+    "verdict": "FAKE",
+    "truthScore": 3,
+    "fakeScore": 97,
+    "confidence": 96,
+    "reasons": [
+      "AI-generated probability: 97% (Likely AI-generated)"
+    ],
+    "aiWriting": {
+      "aiScore": 97,
+      "humanScore": 3,
+      "classLabel": "Likely AI-generated",
+      "chunks": [
+        {
+          "index": 1,
+          "chunk": "Furthermore, it is important to note that artificial intelligence has significantly transformed the modern technological landscape. Moreover, organizations across various industrie",
+          "aiScore": 97,
+          "humanScore": 3,
+          "classLabel": "Likely AI-generated"
+        }
+      ]
+    },
+    "date": "2026-12-18T03:54:03.691Z"
+  },
+  {
+    "id": 1797566031710,
+    "type": "ai-text",
+    "preview": "Furthermore, it is important to note that artificial intelligence has significantly transformed the modern technological",
+    "verdict": "UNVERIFIED",
+    "truthScore": 39,
+    "fakeScore": 61,
+    "confidence": 66,
+    "reasons": [
+      "AI-generated probability: 61% (Cannot determine)"
+    ],
+    "aiWriting": {
+      "aiScore": 61,
+      "humanScore": 39,
+      "classLabel": "Cannot determine",
+      "chunks": [
+        {
+          "index": 1,
+          "chunk": "Furthermore, it is important to note that artificial intelligence has significantly transformed the modern technological landscape.",
+          "aiScore": 76,
+          "humanScore": 24,
+          "classLabel": "Possibly AI-generated"
+        },
+        {
+          "index": 2,
+          "chunk": "Moreover, organizations across various industries are consequently adopting these advanced systems to enhance efficiency.",
+          "aiScore": 58,
+          "humanScore": 42,
+          "classLabel": "Cannot determine"
+        },
+        {
+          "index": 3,
+          "chunk": "In conclusion, this development represents a remarkable advancement in contemporary society.",
+          "aiScore": 49,
+          "humanScore": 51,
+          "classLabel": "Cannot determine"
+        }
+      ]
+    },
+    "date": "2026-12-18T03:53:51.710Z"
+  },
+  {
+    "id": 1797566001362,
+    "type": "ai-text",
+    "preview": "da machan innikku college romba bore adichidhu. canteen la samosa saptom, apram bus miss panniten. veetuku vara late aay",
+    "verdict": "REAL",
+    "truthScore": 69,
+    "fakeScore": 31,
+    "confidence": 74,
+    "reasons": [
+      "AI-generated probability: 31% (Unlikely to be AI-generated)"
+    ],
+    "aiWriting": {
+      "aiScore": 31,
+      "humanScore": 69,
+      "classLabel": "Unlikely to be AI-generated",
+      "chunks": [
+        {
+          "index": 1,
+          "chunk": "da machan innikku college romba bore adichidhu.",
+          "aiScore": 22,
+          "humanScore": 78,
+          "classLabel": "Unlikely to be AI-generated"
+        },
+        {
+          "index": 2,
+          "chunk": "canteen la samosa saptom, apram bus miss panniten.",
+          "aiScore": 40,
+          "humanScore": 60,
+          "classLabel": "Unlikely to be AI-generated"
+        },
+        {
+          "index": 3,
+          "chunk": "veetuku vara late aayiduchu, amma semma kovam.",
+          "aiScore": 30,
+          "humanScore": 70,
+          "classLabel": "Unlikely to be AI-generated"
+        },
+        {
+          "index": 4,
+          "chunk": "nalaikku assignment mudikanum, illana sir kandippa thittuvaaru!",
+          "aiScore": 30,
+          "humanScore": 70,
+          "classLabel": "Unlikely to be AI-generated"
+        }
+      ]
+    },
+    "date": "2026-12-18T03:53:21.362Z"
+  },
+  {
+    "id": 1797565943139,
+    "type": "text",
+    "preview": "NASA announced aliens landed in Chennai yesterday.",
+    "verdict": "UNVERIFIED",
+    "truthScore": 56,
+    "fakeScore": 44,
+    "confidence": 61,
+    "reasons": [
+      "Trusted / official source mentioned: nasa.",
+      "Google News: no matching news report found for this claim — treat with caution.",
+      "No Google News coverage found, so this cannot be confirmed as REAL yet."
+    ],
+    "evidence": [],
+    "googleStatus": "google-news",
+    "aiWriting": {
+      "aiScore": 12,
+      "humanScore": 88,
+      "classLabel": "Very unlikely to be AI-generated",
+      "chunks": [
+        {
+          "index": 1,
+          "chunk": "NASA announced aliens landed in Chennai yesterday.",
+          "aiScore": 12,
+          "humanScore": 88,
+          "classLabel": "Very unlikely to be AI-generated"
+        }
+      ]
+    },
+    "date": "2026-12-18T03:52:23.139Z"
+  },
+  {
+    "id": 1797565924139,
+    "type": "text",
+    "preview": "Hot lemon water cures diabetes completely in 7 days! Doctors are hiding this secret! Forward to all!!!",
+    "verdict": "FAKE",
+    "truthScore": 2,
+    "fakeScore": 98,
+    "confidence": 97,
+    "reasons": [
+      "Matches known fake pattern: No evidence lemon water cures diabetes — miracle-cure hoax.",
+      "Matches known fake pattern: Chain-forward pressure is a classic fake-message pattern.",
+      "Pressure / secrecy words: forward to, secret, doctors are hiding.",
+      "Miracle health cure claim without medical evidence.",
+      "Too many exclamation marks (5) — emotional manipulation style.",
+      "Short claim with no verifiable source mentioned.",
+      "Google News: no matching news report found for this claim — treat with caution."
+    ],
+    "evidence": [],
+    "googleStatus": "google-news",
+    "aiWriting": {
+      "aiScore": 32,
+      "humanScore": 68,
+      "classLabel": "Unlikely to be AI-generated",
+      "chunks": [
+        {
+          "index": 1,
+          "chunk": "Hot lemon water cures diabetes completely in 7 days!",
+          "aiScore": 30,
+          "humanScore": 70,
+          "classLabel": "Unlikely to be AI-generated"
+        },
+        {
+          "index": 2,
+          "chunk": "Doctors are hiding this secret!",
+          "aiScore": 30,
+          "humanScore": 70,
+          "classLabel": "Unlikely to be AI-generated"
+        },
+        {
+          "index": 3,
+          "chunk": "Forward to all!!!",
+          "aiScore": 35,
+          "humanScore": 65,
+          "classLabel": "Unlikely to be AI-generated"
+        }
+      ]
+    },
+    "date": "2026-12-18T03:52:04.139Z"
+  },
+  {
+    "id": 1797565897464,
+    "type": "text",
+    "preview": "ISRO successfully launched the PSLV-C60 SpaDeX mission on December 30, 2024, officials said in a statement.",
+    "verdict": "REAL",
+    "truthScore": 98,
+    "fakeScore": 2,
+    "confidence": 97,
+    "reasons": [
+      "Matches verified fact: ISRO PSLV-C60 SpaDeX mission launched 30 Dec 2024.",
+      "Trusted / official source mentioned: isro, officials said, said in a statement.",
+      "Written like a proper news report (attribution / date / dateline / quotes).",
+      "Google News: 5 matching reports from 4 sources (Hindustan Times, The Hindu, Down To Earth) — widely reported."
+    ],
+    "evidence": [
+      {
+        "title": "ISRO's PSLV-C60 SpaDex successfully launched for key space docking experiment | India News - Hindustan Times",
+        "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNbE1RNGIyUE03OWt0eGM3bUdPZGF5azl3WVBHbXFaSWh0bFFUMWFpdEQtUE1sRUN5R29sY1NDczE3OVRIVHVIV0ltbU1yTFUzYVdnQlFiZi1tMjhOTENodjY3WnFYYlJ2WXhoSnJYZVpJQmYyNmVST1dhZFhqLVdjT0pNc1dGVXBSUl83ekNEOG04eWV0TmlVdV9abkE2SHc4VXR0VEZPcHBnM1pvd1dzdlE0aVZ3VTMzSV8wb040SzVvU3VEaXYtMjhYaXBRcDg2eTJKVFRzU2g4dDNWYlhjOGJwUXc1NnV5R0JSbTBhaVdINkhfVEoybVlvQmVGR0xZeXZjZ3Ztc9IBjAJBVV95cUxPdFQydXRtOGp4VGx2QzZoT1IyUTJJYjdrbmpFcUFJMlA5X1N5NG1mb3FmZ2J2eHVhdGJ4cHd6MFEzbDRJRklpb1JsaTM5bzg3ZktMNzVDVlV4OGNhTGc4NGM3Y1JtOVhyZ2MxbVgzbDBhQml6Vlgwc0Zkb25GYkZmN3VNaUs5RGpVYmpJN1FlM2JGeERyUHlzNmVwY1JiZDRSaWR4bHRHbXU5QkxSLVMyRVpfSExRcTVnMFJ3Q21XTGRkSVVfZ1JaUDAtMWRtelgwcDhTb19mQ1VUWFgxUWc5T3lXUlU1VWlKZ1dIMlRIRVZNMHJsZ0Ewb3NHRjdtb1RuTWlmT2RtMU9Ndm1X?oc=5",
+        "source": "Hindustan Times",
+        "date": "Mon, 30 Dec 2024 08:00:00 GMT"
+      },
+      {
+        "title": "PSLV-C60 launch: ISRO launches SpaDeX mission for space docking - The Hindu",
+        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRzlqZUJ1V25aQjEtSFQzWC1wVk9KZEJsbmdmSG5reC1YRHdpU3lwUjBHNEFqQTdOWWNWaEROMXNuMUFYSVNDcS1aNzZzYkdWX0M2QnRwSExNV1JxZW1obi00ZzUtR1VHbEg1ZlM0d0FLUXZ2eExZcGp4Y2RFdTk3dk5uQ2x3bWpXMFp4c042dVZLd1E4X0Y5azJiOGF6QjJGLUw2Q3QwVGNoSnI1c2ZCY20tZmE0Ynk5ckdJ0gHCAUFVX3lxTE13SW1kWXRvQloxdHRWNE40bDdFQkd3dTRvbk5TTnpHbkR1dl9fQXkzdEJRTG5VY2Jzb1NVRnZEOUFkZm43VnZOWENiQTJNYTlTaVdLWU5YM1ZXT1VSQnM5azVjZVUxYzhXZFJuWXgtcGhoSy15V05KYnFLOUNuTlR2ZXllRHdFalBqTS1JLUgyZ2k2NGhUMUZaTHY4dmRZZ1dHRUZZWkpHWWR6VVdsZ2RRZ0gzOWo2ek5qZHA5bmZLYXFR?oc=5",
+        "source": "The Hindu",
+        "date": "Mon, 30 Dec 2024 08:00:00 GMT"
+      },
+      {
+        "title": "Giant leap for India: ISRO successfully launches space docking mission ‘SpaDeX’ - Down To Earth",
+        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNV29UM1R6c3hUYXR0aU1PNm5aWGFIaVRTSVJ2MWtjR0thbndZMTczTFp4RWc2cC1uU3FFZW4zanhIbElBUkNkNnphMEluMUczRjVsNl92N1pfMVBVSWhZY1c5cGx4ekdxVkFUUDYyZ2Jwckp3WXVacEtJYjNmTmZyUm9FZnNLQXo1N1RYX3VHVnZQbjg1NGJoMUIzelFLbVZaOWdfeGhGSEhRamxMT1pxcW9EMDdYb19DZzN4YS1sODlZRXpJ0gHSAUFVX3lxTE50d0N5UDdOblEzaklQcVZaSEZXbW9ENDMtVG4yTmtvekNRRFVKTTR0TWk0Z1lYelFZT3ozYW9GZ0JmX2lkbTZRSW1yRXFvTHJSRVJmdnd5NnNSUzJ0MjRIdVFyVjR3cVVuT1pwVmRzcGxmZGZQSFBkcnR6MXFQQ0tGR0VsWndKa05qSGdFdF9TVWt5ZUVRX21LTnRoU0lNd0ZQTXNpUndDV2dnMENhNnNqdnVnanVzSWpkVC11b09aVG81aGhJdnZCZEIzSTl3SGxKQQ?oc=5",
+        "source": "Down To Earth",
+        "date": "Mon, 30 Dec 2024 08:00:00 GMT"
+      },
+      {
+        "title": "ISRO Successfully Launches SpaDeX Mission For \"In-Space Docking\" - NDTV",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaXhqdHJ4cmstSnk3b0QzUFhGSU0yY2dtUzNXREhqMC0zUE1aVmhIOFoxbnBXaS0xMy0tY3VTRHNiOElMZFozZFdrSWQ5X0tMTGtoUmRMQmZvREdSYXA1NGJMZ1l3cmhFVm5SaFBQT0FUM3doaW0yNHRsVFJZczMzVFRDUU9oZ0FFTy1aaFFNOFhxdVFzbUVUWnFodk1OQ1nSAacBQVVfeXFMT3VtaGg0akI1eUtMRW9yS2pDLVo5T1E1TWpWZjRMNDZuX2NwaHRnTEFVVkhUZGdGV1RGT1JBazZVUnFuN0pYT0I0SkJZaTBVNi11STJEUmlQWUkxMjhaTS0tMl9oTTVkQzB2X0hpdGhNSzMyVjZFT3VGcllaVTFiZ21ZbU1NUlB6QUtuRGNibW9MQ3hRRE40LUUxb1JpTlRnc2FEcFNIQk0?oc=5",
+        "source": "NDTV",
+        "date": "Mon, 30 Dec 2024 08:00:00 GMT"
+      },
+      {
+        "title": "ISRO’s PSLV-C60 Mission: 10 payload from non-government entities successfully deployed on POEM-4 - The Hindu",
+        "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQQmROVV83MW5yazB1NFNQMXB5SlNyRy1PalhHZGctZTJZMktMdVBRN05vVmVDVzJITlBwY1dQd2QyWjJuSHBWdmtfQVlscTBrdDZxZlpUR3llME54Y0VLemphb3hROFNvMUpVRWxudzQwVGxEMzljWk1RWEw3RUJROUdqOVhFeHp1MUwydktJTXFvc0hBTmtlVWx3X1hzdk1VRUlrU0VvSHFkRWN1aEt0djhfQk5XNk1xdTlDRGdOZ0xIN1c2SjBoMFhpelVMU2s2VlpXeW9fUnQ0Q1ExcFZTNy10dGp5ejVr0gHvAUFVX3lxTE5OcW5tWDVGYnltTURTQWNyQmRUamFqMU9SS2FvSUljeHAycTZnREFJQnpnNzBTeHI5NUhFWU1nbU1yOGEybWhhbWd4X3BqTVpjUW12T3hOeGtMeGlqSGVkNHl6MHlsMGctckJDckM5NHhsbXRJVWNTQWl3UGVpNXg1SkVsV0l3ZksxWGNkZXNiVDJEOVp1SERfa0g0NjhVRGlyT2Z5S2tTcS1Bc2ZRbnhsR3ZXNmZpNlFVYkt6UFlhSDR2MmpNMHhGNzUzamJxU21iV3BfN2hMa3JPckZyWEx0QmJYanltYzBPX01BR0lR?oc=5",
+        "source": "The Hindu",
+        "date": "Tue, 31 Dec 2024 08:00:00 GMT"
+      }
+    ],
+    "googleStatus": "google-news",
+    "aiWriting": {
+      "aiScore": 26,
+      "humanScore": 74,
+      "classLabel": "Unlikely to be AI-generated",
+      "chunks": [
+        {
+          "index": 1,
+          "chunk": "ISRO successfully launched the PSLV-C60 SpaDeX mission on December 30, 2024, officials said in a statement.",
+          "aiScore": 26,
+          "humanScore": 74,
+          "classLabel": "Unlikely to be AI-generated"
+        }
+      ]
+    },
+    "date": "2026-12-18T03:51:37.464Z"
+  },
+  {
+    "id": 1797565830487,
+    "type": "text",
+    "preview": "MK stalin  is a  current CM of Tmil nadu",
+    "verdict": "REAL",
+    "truthScore": 89,
+    "fakeScore": 11,
+    "confidence": 94,
+    "reasons": [
+      "Short claim with no verifiable source mentioned.",
+      "Google News: 11 matching reports from 7 sources (ANI News, The Times of India, The Economic Times) — widely reported."
+    ],
+    "evidence": [
+      {
+        "title": "\"Historic betrayal of Tamil Nadu:\" MK Stalin hits out at Vijay-led TVK govt over Supreme Court verdict on Karthigai Deepam - ANI News",
+        "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPZGhCX1lEcC1FRHUwSExZVFozWEp2SFZmR0tIckJ0OHhmSHBxTk4xRXcyZFhISmtTMEFVWXMzX0RLUEVEakFVdjd4YTZkREU4Tm1YR2xiTTFsellLeERlR2ZYSGxGNkQ4cUxTWDE5ZFhUcHdaMVh2emVWZ0VpbGhXeFI0XzJwTTllUDFYNXlXYy1BY0ZjNGNVOWxhRXJZN2FsYzE1dnJfUmJTMmE5aFlMc1NhZnR4c2h3NjY4bGpGYXFqanNMQVdaYl9Ua0dVOXRkbWZUSERjY1lHd2xtbGZoQkhLR1FGWWF2ZU9TcVZLZDllWEJoQ0JxR0VoQTdadjkycjkzZjF4eXBiSjh4aXE4dQ?oc=5",
+        "source": "ANI News",
+        "date": "Fri, 27 Nov 2026 08:00:00 GMT"
+      },
+      {
+        "title": "'Brought disgrace to Tamil Nadu': Stalin targets TVK govt after Supreme Court's Deepam rebuke - The Times of India",
+        "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPSFR2cWhobVFhVUVScjBYYnRycWhjUjdkVDA5bDZ6cmtDc2ExdUotSjVRUi1Zc3hsZmxEMnd0cjBDQVpHV2s1TWZ6c2RKa2twZU9LOHJUTHpxZDlfRjVxVWktcGVEODRZakJ6blkwLXQ1a19UaFRUSDQtWWRZSk9oUTlvV2lOa3hHM21Cd19GaFc4djV4RHJWYzJ1bm9jY1RvQUkzaW9KNkJGdXNZdEZBcHZSQzc4QW5IdzVKZDk1RTltcmNjM2VEbnduc29ZY21sYmQwQ0djdDNGUkFUR0gzM2tkOGNLOWo1eTdKcHVn?oc=5",
+        "source": "The Times of India",
+        "date": "Mon, 30 Nov 2026 08:00:00 GMT"
+      },
+      {
+        "title": "Delimitation Bill: DMK's MK Stalin says no compromise on Tamil Nadu's Lok Sabha seat share, sets two condi - The Economic Times",
+        "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNYUVTQXhJbjFISE1uOFV4SmtKX2E0QkU3MExBdENHUEJHa1gzdEdwVEpLcEhXQTBEa3JkY01JMzl4aGhWeWh5emQwWkdxQXREaW5KRGdJLV9BbGZ2S2o2Snp4TzFhYmZ4VnJnZlFiYW5QYzdEM19wREJyVTduX1RocHctczhJTlpVdUJFcjJnZFdVdnNrTnVJYjM2QV9nSnBPaExZSUpsT0F4X29rb0ZKSnpDcHdDc0RHY1hJX20yLXVkR2g3aDZFMnNRSUV0bHIxN1AtUG03VDkzRDVQeVhjTW1SNFhEZFh6T3c3QXFqbU5QeXZtblQ0bWpDTnRNRlp6ZFHSAYcCQVVfeXFMUHdwYVJ2QXo4RTRjUmV0V253OEkybWNELVRGNkFkbVNrZVRpSkJfQTRqdW5fZG94em4xcDN6OXBJMWJEV0Y3dlNKZGQzMERZSV8wT3BBbHhWZmtoWjJUMXZfbENnZmFXNVNadGFVbVR5SGZNUmJodW5pWXF6Rmh6eTBpanJTdF9ndnFjUW5fZXU1UmE2OGs1MUxjQkdMNmNKZ1BOLUt2bWU5VWxWMVZXakhsNTF6ZW0wZUJiTHJZU2JXRHEtYUt6YmdENlc5Vlp0NElXd2Y0amEyUEtNTGVXbVVPcE1XY0dqcTBkd1I4S0xRa3ZqSXZJMTFwWWVScXpyUW1ZR1BuOEU?oc=5",
+        "source": "The Economic Times",
+        "date": "Tue, 01 Dec 2026 08:00:00 GMT"
+      },
+      {
+        "title": "MK Stalin alleges police raids on ex-Tamil Nadu minister are political - The News Mill",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQajFMR0w2TWtTMjFXU3F2bjRydzB4bUl2NDJkeHdsdDRXamk5MkpneDBfaGlJZS1UOEdjR25pMmQyNEZCWmx2STdWclA0Tk0wWFBBTk4ydVhvOVAwZUJTeWxsSUllenVxLUZJMGFZcjBlam1kTURkcXBMUTd0NjdXeUU2ZWhOblduSG9ncGE5dHFzSzNWMTZRRGlfS0psaWs5NVV6d3pn?oc=5",
+        "source": "The News Mill",
+        "date": "Fri, 20 Nov 2026 08:00:00 GMT"
+      },
+      {
+        "title": "Tamil Nadu Going into Reverse Gear Under Vijay: Stalin Slams State Development Graph - Deccan Chronicle",
+        "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOX2ViZzlNZXhWT1NTZEtzYTVOZndnTVRsZWJGeURvS0NHS2ltdTMxRGhwdEwzOWkxOGtGcW4yRkR4dnBSM1BmY0NjUkpvTXVqWUJmZmY3eFZkTW5Ra2dXOFRXQVc0NHNBWWowa3RVeVdYaEttN0lseV9DTDJUODZDSXNGYXFCb0ZkLXdBVVpoVU9PakdfcEtxMFdoU2gtZHBYQVdIZVlSY3dySkRpSTZLWnhYN0FPckZ2Q0cwVDA2UUNJaXl0MFpmYk1Oc1FqTV9kM2s5ZVNQS0ZGdE9PZkxaOTVrWULSAeoBQVVfeXFMUGhVdWdycVNjamlhRVQ2WTZUcEptbTIzOG1NNi1oSGJRYzVyNWllUHdKVnhjV2d3Y1RZaTZpbGFHMHlNUXczUkVDTURucWRVMHJEX3ltNncxQTVrZ3RCaEhMQmRxcXR2ZEtrV0ZPaWZ6UDdYb1UyWFhNdEZzUkROclN1Q1RTbTZDSGRMOXExcExzTkhFaG1lb0x3TnZ5cUhQRVNXejFQODJGQkpLZFd0Q0U5NXJNaU1IS21JOGxsZ0pVbFdUUGFRMEhwMllZMlF5RDRTdUNxcGFOWmhJSzNkak1Dd3U4Q2JBbTVB?oc=5",
+        "source": "Deccan Chronicle",
+        "date": "Mon, 02 Nov 2026 08:00:00 GMT"
+      }
+    ],
+    "googleStatus": "google-news",
+    "aiWriting": {
+      "aiScore": 22,
+      "humanScore": 78,
+      "classLabel": "Unlikely to be AI-generated",
+      "chunks": [
+        {
+          "index": 1,
+          "chunk": "MK stalin  is a  current CM of Tmil nadu",
+          "aiScore": 22,
+          "humanScore": 78,
+          "classLabel": "Unlikely to be AI-generated"
+        }
+      ]
+    },
+    "date": "2026-12-18T03:50:30.487Z"
+  },
+  {
+    "id": 1797565781071,
+    "type": "text",
+    "preview": "joseph vijay is a  currect CM of kerala",
+    "verdict": "MISLEADING",
+    "truthScore": 47,
+    "fakeScore": 53,
+    "confidence": 58,
+    "reasons": [
+      "Short claim with no verifiable source mentioned.",
+      "Google News: no matching news report found for this claim — treat with caution."
+    ],
+    "evidence": [],
+    "googleStatus": "google-news",
+    "aiWriting": {
+      "aiScore": 22,
+      "humanScore": 78,
+      "classLabel": "Unlikely to be AI-generated",
+      "chunks": [
+        {
+          "index": 1,
+          "chunk": "joseph vijay is a  currect CM of kerala",
+          "aiScore": 22,
+          "humanScore": 78,
+          "classLabel": "Unlikely to be AI-generated"
+        }
+      ]
+    },
+    "date": "2026-12-18T03:49:41.071Z"
+  },
+  {
+    "id": 1797565738992,
+    "type": "text",
+    "preview": "joseph vijay is a CM of kerala",
+    "verdict": "REAL",
+    "truthScore": 89,
+    "fakeScore": 11,
+    "confidence": 94,
+    "reasons": [
+      "Short claim with no verifiable source mentioned.",
+      "Google News: 12 matching reports from 10 sources (BCCI, The South First, The Hindu) — widely reported."
+    ],
+    "evidence": [
+      {
+        "title": "Vijay Hazare Trophy 2026-27, Assam vs Kerala: Anand Joseph's impactful 3/56 - BCCI",
+        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQlEyOE5RckQ3eDBNT05WTFEta3RvTFo4cE9Xdm9QcDllemNRZklkMFRuOUxqVjJPOU9kWmp4dTJEMWVvUWRHNnZ4V3ZPNDB0SkR3UDdEXzFIUXg4cl83TXd5ektSRW1pQi14NUxYVUhvWDN5TFFzd1hxWUhOS19mQy0tR3hSNnE2UDZRMUI3UU9IRkVCbGhfUW5mX3JYOXY3WHZfVWRqYzZnZGJoRTBlS3QxTFBsSXBTSUYxWkJZemJyb3Vl?oc=5",
+        "source": "BCCI",
+        "date": "Tue, 15 Dec 2026 06:50:00 GMT"
+      },
+      {
+        "title": "TN CM Vijay heading to Keralam; visit to Kalyan Jewellers Navaratri event on agenda - The South First",
+        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNXzRlRnVpNEIzLUdEQ2ljN2NHUEdwd0JCbW1Kem9fR2JyaGxQUnFFbUgwaGh2R3d1SUNic2ZwV1h4TllNODR5TVJ6VVhDZ1BGbXJyV0lIY0l5a2paMkgxUXJGSnhfNDZaTDUtN1pqTndDb0c0LXFWd1dwV1Z5QlBQOGFVNXZVaFNFanR6b0ZERTVOMmVfbm1PN1RLekVVMjNuSDE3Q0FhTWtGQXhiS0JDaFNsRzNJdlZuLWFN?oc=5",
+        "source": "The South First",
+        "date": "Thu, 15 Oct 2026 07:00:00 GMT"
+      },
+      {
+        "title": "Kerala CM urges Tamil Nadu counterpart Vijay to ease restrictions on stone aggregate transport - The Hindu",
+        "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOem1SekdpNG04cmNqeUxqV3dxaEVaU2VyT2pkV3VGbWVjcGtDZ1haZWNpZlJOQ1dmZGJJSGVScjI4cV90bDI3c1JfRV9ocm9xcWZOZXlPZ1o2QVRfa2N2eHZXNDB1WmdQSE1RUnlWTlpOWW9zSlktUzE5eEZVSXBJTmpVZVIwUlZLTXF1cGVNeDJLT3NCVGtaaEIwbEc0QVItaV9SZDh0YUtOakxNdmpxdHdUalNPbjBrc0ZDUUV1UmdJX0ZUazdRSV9OTG9LeXY1NXJVM25vWEIySEE5X1VQZlJ5NUVHQXdhN3dJMTRJUGFHUdIB-AFBVV95cUxQVVlmdENKbkhOMThLcFlJOEM3alFEVU9DNzFZcXZ0MFFia3l3clhUYm1LWHJKb2FXSUZ5MDB5dFVQZF9oaGQ1OEVvZjdKVVRjbGpJcFJoUUNDc004ZkFwc0dJSk1TQnVVWGRXRWJxWFQwcHEwRzYxWVE4Ujh4dDh6bFZBaEpSeGZvcVdHSnRGamRic29FdGZvUG9MR0c3b2RINXFLT3BvR2FUeUN0MVViR0NtbXBCam14TU81UWpIUzFDa3lCVnFNaUY1bjAtWVh4enhLRG8wRXFyWVJTYktRa1M0c0h4aG4wVlhlVlI1ejdNbDkxNmNyTQ?oc=5",
+        "source": "The Hindu",
+        "date": "Tue, 28 Jul 2026 07:00:00 GMT"
+      },
+      {
+        "title": "Don't force us: Keralam warns action against Vijay govt over water release - India Today",
+        "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPRTZsT2hBbnk1QjhsZGxhc1N1bXhhbXBMU2M1eHpOSG8wdGt2Q050Yk5fanNqV0M0RUFjdWszTmc2TUxKVXNrdXREb2t2UUVLSkxqc2M3RXRsaDQ1dWVtdnZfdi13Zl9XU0lWUWk1cjZyU0dTeEtHSC1hVk9KWEsyaFA1aUVEUUtyVXpXUlkwZHl6Tk5fNjFfcGlDNEFSWi13dHlUSGR3bDBsSnBsTnd3VHhUT0Q1YWs3NElCN09WYWJhZEkzZlZhQ25pR2lBX2pCZUR3VExEcHcxcEtFWnloZ09rT3Bkd9IB6wFBVV95cUxPREZfU2JVdFNQN3JPNDMxa0VIeDR6TW5zYzF5TDZqcFVrbzluT2o1RW1CRzJwdGlOWm5SOGppVk43M2tyOFZqRy10QWFRLUFCUDRsaDNZbnRPaXNSYjJYelljZEJGQ3NZMmZmRm5LN0FzTXVhT2FiV0tTQ3U2eHlWVWwwZ2VHdzlGVERrNkN3SjNPanZpaGc5dGthR3dBaDRQcVZ1bDFxZVlxVUJhay1YR3M1LVk4Tkt2OGVRSWw2aGVhRGR1OUF1Skw0NExRUWlHcUhNSGM5cUlTNGhRXzRHNW5iLVN3RHN4ZHNZ?oc=5",
+        "source": "India Today",
+        "date": "Fri, 04 Dec 2026 08:00:00 GMT"
+      },
+      {
+        "title": "If Vijay contests, he’ll become Keralam CM: Swami Jana Theertha - ThePrint",
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMFhlcEV6a09tQWNlU05pMFA0RDBtd3lRRmVLZEdBYUZjdGNPRkxucUNNamtYY2dldVYyODUxVWVVeVBrcHNva0ZCeUN5bG1Qckcwdk5WY0kwcEtwQy1iSHpMeWhwTC1EdGZiZlJldW9nNnl4YkdfclRDWmdna3E2QjJmdV9rRWJLZ2JMZFZ1ZWxNMHVZUkt2NEFhQdIBoAFBVV95cUxQckx2NVNGNlBibm1MRjB5aHdiWWhWY2daNHpVb0NNY3dBSW9iLW5aR091b1dsRWNaQV9ldVFiWkVaam1reU5hNVhubUFkSG1IRVJZY2RORlE3RERfNXdLeTM0cndNejIzeExTd2hJU25sNndWZEhSSTR2RVBsMXRTdDZpVlRoS0FoaDJTc3dqOHlVUF9oNE5jbHdhcnFJWndE?oc=5",
+        "source": "ThePrint",
+        "date": "Fri, 25 Sep 2026 07:00:00 GMT"
+      }
+    ],
+    "googleStatus": "google-news",
+    "aiWriting": {
+      "aiScore": 12,
+      "humanScore": 88,
+      "classLabel": "Very unlikely to be AI-generated",
+      "chunks": [
+        {
+          "index": 1,
+          "chunk": "joseph vijay is a CM of kerala",
+          "aiScore": 12,
+          "humanScore": 88,
+          "classLabel": "Very unlikely to be AI-generated"
+        }
+      ]
+    },
+    "date": "2026-12-18T03:48:58.992Z"
+  }
+]

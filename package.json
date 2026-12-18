@@ -1,0 +1,1 @@
+{"description":"TruthCheck — AI-Based Fake Media Detection System","main":"server.js","name":"truthcheck","scripts":{"start":"node server.js"},"version":"1.0.0"}
